@@ -5,7 +5,7 @@ permalink: /about/
 ---
 Hi, I am Rohit Jain.
 
-I am a Software Development Engineer with almost 5 years of experience building, scaling, and operating backend, web, and mobile systems. I have worked across Amazon Pay core services, Prime Video international expansion, developer tooling, automation, and early-stage crypto/web applications.
+I am a Software Engineer with 5+ years of experience building scalable payment systems and fintech infrastructure at Amazon and PayPal, with expertise in system design, security, and cross-functional delivery.
 
 My work spans technical design, implementation, debugging, production releases, operational excellence, and application security reviews. I like owning ambiguous problems end to end, improving reliability and latency, and turning manual operational workflows into repeatable systems.
 
@@ -13,17 +13,13 @@ Check out my projects on [GitHub](https://github.com/rohitjain00).
 
 ## Skills
 
-**Languages:** Java, JavaScript, TypeScript, Python, Dart
+**Languages & Frameworks:** Java, Kotlin (Spring Boot, Dropwizard), Python
 
-**Frontend:** ES6, Angular, Jekyll
+**Databases & APIs:** GraphQL, MySQL, PostgreSQL, DynamoDB, MongoDB, RESTful APIs
 
-**Mobile:** React Native, Flutter
+**Cloud & Infrastructure:** AWS (SQS, SNS, DynamoDB, RDS, KMS, CloudWatch, Step Functions), Docker, Terraform, CI/CD, Nginx, AI-Assisted Development (Claude, LLM-based workflows)
 
-**Databases and APIs:** GraphQL, DynamoDB, MySQL, MongoDB
-
-**Cloud Services:** AWS, SQS, SNS, DynamoDB, CloudWatch, Step Functions
-
-**Misc:** Nginx, Docker, CI/CD
+**Testing & Practices:** JUnit, Mockito, Unit & Integration Testing, Microservices Architecture, Agile/Scrum
 
 ## Projects
 
@@ -41,7 +37,7 @@ Check out my projects on [GitHub](https://github.com/rohitjain00).
 
 4. #### [dev-portfolio-blog](https://github.com/rohitjain00/dev-portfolio-blog)
 
-    A Jekyll theme used to host blogs, profiles, and resumes. This site uses the same theme. The project has over 12k downloads and has been used by more than 60 people for portfolio hosting.
+    A Jekyll theme used to host blogs, profiles, and resumes. This site uses the same theme. The project has over 100 stars on GitHub and is used by more than 100 users for hosting their portfolios.
 
 5. #### [Clock App](https://github.com/rohitjain00/ClockApp)
 
@@ -49,7 +45,21 @@ Check out my projects on [GitHub](https://github.com/rohitjain00).
 
 ## Work Experience
 
-* #### Software Development Engineer @[Amazon](https://www.amazon.com/) - (Aug 2021 - Present)
+* #### Software Developer Engineer III @[PayPal](https://www.paypal.com/) - (Mar 2025 - Present)
+
+    * Working on Zettle–PayPal unification for payment methods.
+    * Architected Zettle–PayPal risk integration preventing fraudulent merchant onboarding, protecting $250M+ USD transaction volume with a 4% reduction in high-risk merchants.
+    * Led transaction sync system enabling instant payouts across 10+ countries, reducing payout latency from T+1/T+2 days to real-time for more than 200k merchants.
+    * Integrated GenAI-assisted coding practices into daily sprints to fast-track feature delivery and automate routine testing patterns.
+
+* #### Software Developer Engineer II @[PayPal](https://www.paypal.com/) - (May 2023 - Mar 2025)
+
+    * Worked on Zettle's Alternate Payment Methods and Payouts team.
+    * Migrated 115K merchants to Zettle offline payments with zero disruption; implemented AWS KMS encryption across 3+ services for security compliance.
+    * Resolved a critical payment processing failure that halted revenue for 13,000 MX merchants, building an automated recovery process with internal and external teams.
+    * Enhanced application security and stability through a comprehensive upgrade and data encryption migration.
+
+* #### Software Development Engineer @[Amazon](https://www.amazon.com/) - (Aug 2021 - Mar 2023)
 
     * Working on Amazon Pay core services.
     * Migrated a payment contract service, decreasing latency for contract-related calls by up to 30% and reducing operational load by up to 20%.
