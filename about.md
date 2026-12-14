@@ -5,7 +5,7 @@ permalink: /about/
 ---
 Hi, I am Rohit Jain.
 
-I am a Software Engineer with 5+ years of experience building scalable payment systems and fintech infrastructure at Amazon and PayPal, with expertise in system design, security, and cross-functional delivery.
+I am a Software Engineer with **5+ years of experience** building **scalable payment systems** and **fintech infrastructure** at **Amazon** and **PayPal**, with expertise in **system design**, **application security**, and **cross-functional delivery**.
 
 My work spans technical design, implementation, debugging, production releases, operational excellence, and application security reviews. I like owning ambiguous problems end to end, improving reliability and latency, and turning manual operational workflows into repeatable systems.
 
@@ -47,32 +47,32 @@ Check out my projects on [GitHub](https://github.com/rohitjain00).
 
 * #### Software Developer Engineer III @[PayPal](https://www.paypal.com/) - (Mar 2025 - Present)
 
-    * Working on Zettle–PayPal unification for payment methods.
-    * Architected Zettle–PayPal risk integration preventing fraudulent merchant onboarding, protecting $250M+ USD transaction volume with a 4% reduction in high-risk merchants.
-    * Led transaction sync system enabling instant payouts across 10+ countries, reducing payout latency from T+1/T+2 days to real-time for more than 200k merchants.
-    * Integrated GenAI-assisted coding practices into daily sprints to fast-track feature delivery and automate routine testing patterns.
+    * Working on **Zettle–PayPal unification** for payment methods.
+    * Architected **Zettle–PayPal risk integration** preventing fraudulent merchant onboarding, protecting **$250M+ USD** transaction volume with a **4% reduction** in high-risk merchants.
+    * Led **transaction sync system** enabling **instant payouts across 10+ countries**, reducing payout latency from **T+1/T+2 days to real-time** for **200k+ merchants**.
+    * Integrated **GenAI-assisted coding** practices into daily sprints to fast-track feature delivery and automate routine testing patterns.
 
 * #### Software Developer Engineer II @[PayPal](https://www.paypal.com/) - (May 2023 - Mar 2025)
 
-    * Worked on Zettle's Alternate Payment Methods and Payouts team.
-    * Migrated 115K merchants to Zettle offline payments with zero disruption; implemented AWS KMS encryption across 3+ services for security compliance.
-    * Resolved a critical payment processing failure that halted revenue for 13,000 MX merchants, building an automated recovery process with internal and external teams.
-    * Enhanced application security and stability through a comprehensive upgrade and data encryption migration.
+    * Worked on Zettle's **Alternate Payment Methods** and **Payouts** team.
+    * Migrated **115K merchants** to Zettle offline payments with **zero disruption**; implemented **AWS KMS encryption** across **3+ services** for security compliance.
+    * Resolved a **critical payment processing failure** that halted revenue for **13,000 MX merchants**, building an **automated recovery process** with internal and external teams.
+    * Enhanced application security and stability through a comprehensive upgrade and **data encryption migration**.
 
 * #### Software Development Engineer @[Amazon](https://www.amazon.com/) - (Aug 2021 - Mar 2023)
 
-    * Working on Amazon Pay core services.
-    * Migrated a payment contract service, decreasing latency for contract-related calls by up to 30% and reducing operational load by up to 20%.
-    * Worked on a fast-paced live issue that prevented Amazon Pay from being disabled by more than 51 clients in the India marketplace.
-    * Experienced in application security, threat analysis, and risk mitigation for production releases.
-    * Worked on Prime Video international expansion.
-    * Automated price-change workflows across countries, reducing process time from 1 week to 2 days.
-    * Helped launch Prime Video in local currency in Sweden.
+    * Worked on **Amazon Pay core services**.
+    * Migrated a payment contract service, decreasing **latency by up to 30%** and reducing **operational load by up to 20%**.
+    * Resolved a fast-paced live issue that prevented Amazon Pay from being disabled by **51+ clients** in the India marketplace.
+    * Experienced in **application security**, **threat analysis**, and **risk mitigation** for production releases.
+    * Worked on **Prime Video international expansion**.
+    * Automated price-change workflows across countries, reducing process time from **1 week to 2 days**.
+    * Helped launch **Prime Video in Sweden** with local currency.
 
 * #### Software Development Engineer Intern @[Amazon Prime Video](https://www.primevideo.com) - (Feb 2021 - Jul 2021)
 
-    * Updated string lookup logic for Prime Video, saving up to 40% in storage for translated strings while launching a new country.
-    * Worked on an internal automation tool that acted as an admin dashboard for launching new countries and helped automate the launch flow using AWS Step Functions.
+    * Updated string lookup logic for Prime Video, saving **up to 40% in storage** for translated strings during country launches.
+    * Built an internal automation dashboard using **AWS Step Functions** to streamline country launches.
 
 * #### Contractor @[IOV](https://iov.one/) - (Aug 2020 - Dec 2020)
 
